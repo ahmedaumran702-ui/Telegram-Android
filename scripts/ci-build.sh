@@ -8,4 +8,6 @@ sudo rm -rf "$SDK/ndk" "$SDK/system-images" || true
 yes | "$SDKMANAGER" --install "ndk;27.2.12479018" "platforms;android-36" "build-tools;36.0.0" > /dev/null
 echo "sdk.dir=$SDK" > local.properties
 echo "ndk.dir=$SDK/ndk/27.2.12479018" >> local.properties
+ABI_ARG="${TIQ_ABI:-}"
+if [ -n "$ABI_ARG" ]; then sed -i "s/abiFilters \"armeabi-v7a\", \"arm64-v8a\", \"x86\", \"x86_64\"/abiFilters \"$ABI_ARG\"/g" TMessagesProj_App/build.gradle; fi
 ./gradlew TMessagesProj_App:assembleRelease --no-daemon --stacktrace
