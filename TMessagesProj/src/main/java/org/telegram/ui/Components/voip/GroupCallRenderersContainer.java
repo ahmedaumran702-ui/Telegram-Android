@@ -183,6 +183,7 @@ public class GroupCallRenderersContainer extends FrameLayout {
         backDrawable.setColor(Color.WHITE);
         backButton.setImageDrawable(backDrawable);
         backButton.setScaleType(ImageView.ScaleType.FIT_CENTER);
+        backButton.setContentDescription(LocaleController.getString(R.string.AccDescrGoBack));
         backButton.setPadding(AndroidUtilities.dp(16), 0, AndroidUtilities.dp(16), 0);
         backButton.setBackground(Theme.createSelectorDrawable(ColorUtils.setAlphaComponent(Color.WHITE, 55)));
         topShadowView = new View(context);

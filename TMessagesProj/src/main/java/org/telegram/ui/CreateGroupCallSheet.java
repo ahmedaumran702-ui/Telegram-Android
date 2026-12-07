@@ -77,6 +77,7 @@ public class CreateGroupCallSheet extends BottomSheetWithRecyclerListView {
 
         closeButton = new ImageView(context);
         closeButton.setImageResource(R.drawable.ic_close_white);
+        closeButton.setContentDescription(getString(R.string.AccDescrClose));
         closeButton.setColorFilter(new PorterDuffColorFilter(0xFF848D94, PorterDuff.Mode.SRC_IN));
         topView.addView(closeButton, LayoutHelper.createFrame(24, 24, Gravity.RIGHT | Gravity.TOP, 0, 14, 14, 0));
         ScaleStateListAnimator.apply(closeButton);

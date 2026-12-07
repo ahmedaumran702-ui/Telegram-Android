@@ -2911,6 +2911,7 @@ public class ChatAttachAlert extends AttachSheetDialog implements NotificationCe
         moveCaptionButton.setScaleType(ImageView.ScaleType.CENTER);
         ThemeBind.colorFilter(moveCaptionButton, Theme.key_windowBackgroundWhiteGrayText2, resourcesProvider, PorterDuff.Mode.SRC_IN);
         moveCaptionButton.setImageResource(R.drawable.menu_link_above);
+        moveCaptionButton.setContentDescription(getString(R.string.AccDescrMoveCaption));
         moveCaptionButton.setVisibility(View.GONE);
         moveCaptionButton.setOnClickListener(v -> {
             if (!captionAbove) {
@@ -3463,6 +3464,7 @@ public class ChatAttachAlert extends AttachSheetDialog implements NotificationCe
         topCommentMoveButton = new ImageView(context);
         topCommentMoveButton.setScaleType(ImageView.ScaleType.CENTER);
         topCommentMoveButton.setImageResource(R.drawable.menu_link_below);
+        topCommentMoveButton.setContentDescription(getString(R.string.AccDescrMoveCaption));
         ThemeBind.colorFilter(topCommentMoveButton, Theme.key_chat_messagePanelIcons, resourcesProvider, PorterDuff.Mode.SRC_IN);
         topCommentTextView.addView(topCommentMoveButton, LayoutHelper.createFrame(40, 40, Gravity.BOTTOM | Gravity.RIGHT, 0, 0, 60, 0));
         topCommentMoveButton.setOnClickListener(v -> {

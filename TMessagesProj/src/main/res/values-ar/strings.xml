@@ -1243,4 +1243,9 @@
     <string name="RemindTodayAt">\'ذكّرني اليوم عند\' HH:mm</string>
     <string name="RemindDayAt">\'ذكّرني بتاريخ\' d MMM \'عند\' HH:mm</string>
     <string name="RemindDayYearAt">\'ذكّرني بتاريخ\' d MMM yyyy \'عند\' HH:mm</string>
+    <string name="AccDescrAddPeople">إضافة أشخاص</string>
+    <string name="AccDescrHideKeyboard">إخفاء لوحة المفاتيح</string>
+    <string name="AccDescrClose">إغلاق</string>
+    <string name="AccDescrSendMessage">إرسال الرسالة</string>
+    <string name="AccDescrMoveCaption">نقل التسمية</string>
 </resources>

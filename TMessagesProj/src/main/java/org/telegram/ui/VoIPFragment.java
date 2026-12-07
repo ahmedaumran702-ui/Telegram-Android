@@ -1151,6 +1151,7 @@ public class VoIPFragment implements
         addIcon = new ImageView(context);
         addIcon.setBackground(Theme.createSelectorDrawable(ColorUtils.setAlphaComponent(Color.WHITE, (int) (255 * 0.3f))));
         addIcon.setImageResource(R.drawable.msg_addcontact);
+        addIcon.setContentDescription(LocaleController.getString(R.string.AccDescrAddPeople));
         addIcon.setPadding(dp(16), dp(16), dp(16), dp(16));
         frameLayout.addView(addIcon, LayoutHelper.createFrame(56, 56, Gravity.TOP | Gravity.RIGHT));
         ScaleStateListAnimator.apply(addIcon);
