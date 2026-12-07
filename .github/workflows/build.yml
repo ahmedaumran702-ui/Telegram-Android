@@ -26,22 +26,8 @@ jobs:
       - uses: gradle/actions/setup-gradle@v3
         with:
           cache-read-only: false
-      - name: Free disk space
-        run: |
-          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/lib/android/sdk/ndk /usr/local/lib/android/sdk/system-images || true
-          df -h /
-      - uses: android-actions/setup-android@v3
-      - name: Cache NDK
-        uses: actions/cache@v4
-        with:
-          path: ${{ env.ANDROID_HOME }}/ndk/27.2.12479018
-          key: ndk-27.2.12479018
-      - name: Install SDK pieces
-        run: |
-          yes | sdkmanager --install "ndk;27.2.12479018" "platforms;android-36" "build-tools;36.0.0" > /dev/null
-          echo "sdk.dir=$ANDROID_HOME" > local.properties
-      - name: Build release arm64
-        run: ./gradlew TMessagesProj_App:assembleRelease --no-daemon --stacktrace
+      - name: Build release
+        run: bash scripts/ci-build.sh
       - uses: actions/upload-artifact@v4
         with:
           name: apk
