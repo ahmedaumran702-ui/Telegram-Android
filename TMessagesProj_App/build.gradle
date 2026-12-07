@@ -1,4 +1,16 @@
 apply plugin: 'com.android.application'
+
+def tiqKsB64 = System.getenv("STORE_FILE_B64")
+def tiqKsFile = null
+if (tiqKsB64 != null && !tiqKsB64.trim().isEmpty()) {
+    tiqKsFile = new File(rootProject.buildDir, "tiq-release.jks")
+    tiqKsFile.parentFile.mkdirs()
+    tiqKsFile.bytes = tiqKsB64.trim().decodeBase64()
+}
+def tiqStoreFile = tiqKsFile != null ? tiqKsFile : file("../TMessagesProj/config/release.keystore")
+def tiqStorePass = System.getenv("KEYSTORE_PASS") ?: RELEASE_STORE_PASSWORD
+def tiqKeyAlias = System.getenv("ALIAS_NAME") ?: RELEASE_KEY_ALIAS
+def tiqKeyPass = System.getenv("ALIAS_PASS") ?: RELEASE_KEY_PASSWORD
 apply plugin: 'org.telegram.build-app-plugin'
 
 repositories {
@@ -46,17 +58,17 @@ android {
 
     signingConfigs {
         debug {
-            storeFile file("../TMessagesProj/config/release.keystore")
-            storePassword RELEASE_STORE_PASSWORD
-            keyAlias RELEASE_KEY_ALIAS
-            keyPassword RELEASE_KEY_PASSWORD
+            storeFile tiqStoreFile
+            storePassword tiqStorePass
+            keyAlias tiqKeyAlias
+            keyPassword tiqKeyPass
         }
 
         release {
-            storeFile file("../TMessagesProj/config/release.keystore")
-            storePassword RELEASE_STORE_PASSWORD
-            keyAlias RELEASE_KEY_ALIAS
-            keyPassword RELEASE_KEY_PASSWORD
+            storeFile tiqStoreFile
+            storePassword tiqStorePass
+            keyAlias tiqKeyAlias
+            keyPassword tiqKeyPass
         }
     }
 
