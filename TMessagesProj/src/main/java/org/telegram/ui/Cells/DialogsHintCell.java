@@ -100,6 +100,7 @@ public class DialogsHintCell extends FrameLayout implements Theme.Colorable {
 
         closeView = new ImageView(context);
         closeView.setImageResource(R.drawable.msg_close);
+        closeView.setContentDescription(LocaleController.getString(R.string.AccDescrClose));
         closeView.setPadding(dp(6), dp(6), dp(6), dp(6));
         addView(closeView, LayoutHelper.createFrame(36, 36, (LocaleController.isRTL ? Gravity.LEFT : Gravity.RIGHT) | Gravity.CENTER_VERTICAL, -4, 0, -4, 0));
         closeView.setVisibility(GONE);

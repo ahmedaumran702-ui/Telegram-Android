@@ -669,6 +669,7 @@ public class ShareTopView extends FrameLayout implements NotificationCenter.Noti
             closeButton = new ImageView(context);
             closeButton.setScaleType(ImageView.ScaleType.CENTER);
             closeButton.setImageResource(R.drawable.input_clear);
+            closeButton.setContentDescription(LocaleController.getString(R.string.AccDescrClose));
             ThemeBind.colorFilter(closeButton, Theme.key_glass_defaultIcon, resourcesProvider, PorterDuff.Mode.MULTIPLY);
             closeButton.setBackground(Theme.createSelectorDrawable(Theme.getColor(Theme.key_listSelector, resourcesProvider), 1, dp(18)));
             closeButton.setVisibility(GONE);

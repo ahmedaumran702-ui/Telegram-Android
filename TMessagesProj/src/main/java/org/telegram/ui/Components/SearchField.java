@@ -65,6 +65,7 @@ public class SearchField extends FrameLayout implements Theme.Colorable {
 
         clearSearchImageView = new ImageView(context);
         clearSearchImageView.setScaleType(ImageView.ScaleType.CENTER);
+        clearSearchImageView.setContentDescription(getContext().getString(R.string.AccDescrClearSearch));
         clearSearchImageView.setImageDrawable(progressDrawable = new CloseProgressDrawable2() {
             @Override
             protected int getCurrentColor() {

@@ -1248,4 +1248,5 @@
     <string name="AccDescrClose">إغلاق</string>
     <string name="AccDescrSendMessage">إرسال الرسالة</string>
     <string name="AccDescrMoveCaption">نقل التسمية</string>
+    <string name="AccDescrClearSearch">مسح البحث</string>
 </resources>

@@ -12140,4 +12140,5 @@
     <string name="AccDescrClose">Close</string>
     <string name="AccDescrSendMessage">Send message</string>
     <string name="AccDescrMoveCaption">Move caption</string>
+    <string name="AccDescrClearSearch">Clear search</string>
 </resources>

@@ -1505,6 +1505,7 @@ public class CallLogActivity extends BaseFragment implements NotificationCenter.
 		final ImageView optionsView = new ImageView(context);
 		optionsView.setScaleType(ImageView.ScaleType.CENTER);
 		optionsView.setImageResource(R.drawable.ic_ab_other);
+		optionsView.setContentDescription(LocaleController.getString(R.string.AccDescrMoreOptions));
 		ThemeBind.colorFilter(optionsView, Theme.key_windowBackgroundWhiteGrayText, resourcesProvider, PorterDuff.Mode.SRC_IN);
 		ThemeBind.selectorBackground(optionsView, Theme.createSelectorDrawable(Theme.getColor(Theme.key_listSelector, resourcesProvider)), null, ThemeBind.of(Theme.key_listSelector), resourcesProvider);
 		if (creator) {
